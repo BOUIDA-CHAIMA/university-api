@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8081/logs/add/2
+method: POST
+body:
+  type: json
+  content: '{ "content": "Consultation du profil" }'
+order: 2000

@@ -1,0 +1,6 @@
+$kind: http-request
+name: getAll
+url: http://localhost:8081/users/all
+method: GET
+examples: .resources/getAll-1.resources/examples
+order: 3000

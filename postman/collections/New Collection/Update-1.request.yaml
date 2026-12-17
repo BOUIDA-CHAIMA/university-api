@@ -1,0 +1,9 @@
+$kind: http-request
+name: Update
+url: http://localhost:8081/users/update/1
+method: PUT
+body:
+  type: json
+  content: ""
+examples: .resources/Update-1.resources/examples
+order: 4794

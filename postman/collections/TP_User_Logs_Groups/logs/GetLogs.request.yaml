@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8081/logs/5
+method: GET
+order: 1000

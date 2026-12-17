@@ -1,0 +1,14 @@
+$kind: http-request
+name: add user
+url: http://localhost:8081/users/add
+method: POST
+body:
+  type: json
+  content: " {\r
+
+    \        \"email\": \"Romdhane@gmail.com\",\r
+
+    \        \"name\": \"Romdhane\"\r
+
+    \    }"
+order: 2000

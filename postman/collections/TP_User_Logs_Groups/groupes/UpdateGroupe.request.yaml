@@ -1,0 +1,8 @@
+$kind: http-request
+name: UpdateGroupe
+url: http://localhost:8081/groupes/update/1
+method: PUT
+body:
+  type: json
+  content: '{ "libelle": "GL5 soir", "capacite": 35 }'
+order: 2000

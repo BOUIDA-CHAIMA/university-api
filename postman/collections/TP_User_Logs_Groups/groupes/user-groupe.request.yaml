@@ -1,0 +1,5 @@
+$kind: http-request
+name: user/groupe
+url: http://localhost:8081/groupes/3/users/103
+method: POST
+order: 3000
